@@ -1,0 +1,30 @@
+[
+  {
+    "id": 101,
+    "name": "Minimalist Acoustic Wall Panel",
+    "price": "129.00",
+    "currency": "EUR",
+    "category": "Interior Architecture",
+    "highlights": [
+      "Natural oak veneer finish",
+      "Class A sound absorption",
+      "Easy modular installation"
+    ],
+    "image_url": "https://example.com/assets/acoustic-panel.jpg",
+    "cta_label": "Order Samples"
+  },
+  {
+    "id": 102,
+    "name": "Pro Studio Key Light 120W",
+    "price": "249.50",
+    "currency": "EUR",
+    "category": "Video Production",
+    "highlights": [
+      "CRI 97+ color accuracy",
+      "Silent active cooling",
+      "App & DMX wireless control"
+    ],
+    "image_url": "https://example.com/assets/key-light.jpg",
+    "cta_label": "Explore Specs"
+  }
+]
